@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex-06</title>
+    <script>
+ 
+        function conver(){
+        var raio ;
+        var area ;
+ 
+        raio=parseFloat(document.getElementById('raio').value)
+        area = 3.14 * (raio * raio )
+        document.getElementById("txtresult").value = area;
+        }
+ 
+    </script>
+</head>
+<body>
+    <form>
+        Raio:
+         <input  id="raio" type="text" size="10">
+         <br><br>
+         <input id="btnbotão" type="button" value="Calcular" onclick="conver();">
+        <br><br>
+        Resultado:
+         <input  id="txtresult" type="txt" size="10">
+         <input  type="submit" value="Limpar" size="10"></input>
+    </form>
+   
+</body>
+</html>

@@ -1,0 +1,40 @@
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ex-08</title>
+</head>
+<body>
+ 
+<script>  
+        function converterDolarParaReal() {
+            var cotacao;
+            var quantidade;
+            var valorReal;
+ 
+            quantidade=Number(document.getElementById("txtquantidade").value);
+            cotacao=Number(document.getElementById("txtcotacao").value);
+            valorReal=cotacao*quantidade;
+            document.getElementById("txtvalorReal").value = valorReal
+ 
+             }
+</script>
+<head>
+<body>
+<form>
+    Cotaçao:
+<input  id="txtcotacao" type="text" size="10">
+<br><br>
+    Quantidade:
+<input  id="txtquantidade" type="text" size="10">
+<br><br>
+    ValorReal:
+<input  id="txtvalorReal" type="txt" size="10">
+<input  type="submit" value="Limpar" size="10"></input>
+<input id="btnValorReal" type="button" value="Converter" onclick="converterDolarParaReal();">
+
+
+</form>
+ 
+</body>
+</html>

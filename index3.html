@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex-03</title>
+</head>
+<body>
+    <script>
+ 
+        function conver(){
+            var celsius;
+            var Resultado;
+            celsius = parseFloat(document.getElementById('celsius').value);
+            Resultado = (celsius -32) * (5/9)
+            document.getElementById("txtresult").value = Resultado;
+        }
+       
+    </script>
+</body>
+<form>
+    Fahrenheit:
+     <input  id="celsius" type="text" size="10">
+     <br><br>
+     <input id="btnbotão" type="button" value="Converter" onclick="conver();">
+    <br><br>
+    Resultado:
+     <input  id="txtresult" type="txt" size="10">
+     <input  type="submit" value="Limpar" size="10"></input>
+</form>
+ 
+</html>

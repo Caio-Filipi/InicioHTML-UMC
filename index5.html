@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ex-05</title>
+</head>
+<body>
+<label for="dataNascimento">Data de nascimento:</label>
+<input type="date" id="dataNascimento">
+<br><br>
+<button id="calcular">Calcular</button>
+<p id="resultado"></p>
+<script>
+       document.getElementById("calcular").onclick = function() {
+           
+           const dataNascimento = new Date(document.getElementById("dataNascimento").value);
+           
+           if (isNaN(dataNascimento.getTime())) {
+               document.getElementById("resultado").innerText = "Por favor, insira uma data válida.";
+               return;
+           }
+           
+           function calcularIdade(dataNascimento) {
+               const hoje = new Date();
+               const anoAtual = hoje.getFullYear();
+               const mesAtual = hoje.getMonth() + 1;
+               const diaAtual = hoje.getDate();
+               const anoNascimento = dataNascimento.getFullYear();
+               const mesNascimento = dataNascimento.getMonth() + 1;
+               const diaNascimento = dataNascimento.getDate();
+               
+               const idade = (anoAtual - anoNascimento) + (mesAtual - mesNascimento) / 12 + (diaAtual - diaNascimento) / 365;
+               return Math.floor(idade);
+           }
+           
+           const idade = calcularIdade(dataNascimento);
+           document.getElementById("resultado").innerText = `A sua idade é ${idade} anos.`;
+       }
+</script>
+</body>
+</html>

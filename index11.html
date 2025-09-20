@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title><Ex-11></Ex-11></title>
+</head>
+<body>
+</body>
+</html>
+<script>  
+
+    function mult(){
+            var n1;
+            var resto;
+
+            n1 = Number(document.getElementById("txtn1").value);
+            resto = n1 % 6;
+            document.getElementById("txtresto").value = resto;
+        }
+
+</script>  
+</head>
+<body>
+<form>
+        N1:
+<input  id="txtn1" type="text" size="10">
+<br><br>
+        Resultado:
+<input  id="txtresto" type="txt" size="10">
+<input  type="submit" value="Limpar" size="10"></input>
+<input id="btnresto" type="button" value="resto" onclick="mult();">
+
+
+</form>

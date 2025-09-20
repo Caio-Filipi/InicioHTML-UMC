@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex-9</title>
+</head>
+<body>
+    <script>  
+        function troca_valor(){
+                var valor_a;
+                var valor_b;
+                var aux;
+     
+                valor_a = Number(document.getElementById("txtn1").value);
+                valor_b = Number(document.getElementById("txtn2").value);
+                aux = valor_b;
+                valor_b = valor_a;
+                valor_a = aux;
+                document.getElementById("txt_troca_a").value = valor_a;
+                document.getElementById("txt_troca_b").value = valor_b;
+            }
+        alert("Digite 2 numeros");
+     </script>  
+     </head>
+     <body>
+     <form>
+        Insira o valor de A:
+     <input  id="txtn1" type="text" size="10">
+     <br><br>
+        Insira o valor de B:
+     <input  id="txtn2" type="text" size="10">
+     <br><br>
+     <input id="btntroca" type="button" value="troca" onclick="troca_valor();">
+     <br><br>
+        Valores trocados:
+     <br><br>
+        Valor de A:
+     <input  id="txt_troca_a" type="txt" size="10">
+        Valor de B:
+     <input  id="txt_troca_b" type="txt" size="10">
+     <input  type="submit" value="Limpar" size="10"></input>    
+     </form>
+</body>
+</html>
